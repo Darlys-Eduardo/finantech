@@ -69,6 +69,13 @@ export const empresa = {
       foto: "/images/augusto.jpg",
       alt: "Foto de Augusto Almeida da Silva",
       descricao: "Responsável pelo planejamento, acompanhamento e organização dos projetos, garantindo o cumprimento das atividades e dos objetivos da empresa."
+    },
+    {
+      nome: "Mateus Henrique Barbosa Lima",
+      cargo: "Analista de Qualidade de Software (QA)",
+      foto: "/images/mateus.jpg",
+      alt: "Foto de Augusto Almeida da Silva",
+      descricao: "Responsável por testar os sistemas da FinanTech, identificar erros e garantir o bom funcionamento e a qualidade das funcionalidades."
     }
   ]
 };

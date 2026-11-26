@@ -72,7 +72,7 @@ export const empresa = {
     },
     {
       nome: "Mateus Henrique Barbosa Lima",
-      cargo: "Analista de Qualidade de Software (QA)",
+      cargo: "Analista de Qualidade de Software",
       foto: "/images/mateus.jpg",
       alt: "Foto de Augusto Almeida da Silva",
       descricao: "Responsável por testar os sistemas da FinanTech, identificar erros e garantir o bom funcionamento e a qualidade das funcionalidades."

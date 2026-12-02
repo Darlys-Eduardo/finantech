@@ -1,3 +1,4 @@
+
 ---
 import LayoutBase from '../layouts/LayoutBase.astro';
 import Cartao from '../components/Cartao.astro';
@@ -12,24 +13,48 @@ import { empresa } from '../data/empresa.js';
 		<div class="container">
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
-				<p>Precisa organizar melhor suas finanças? Entre em contato com a {empresa.nome}!</p>
+				<p>
+					Precisa organizar melhor suas finanças?
+					Entre em contato com a {empresa.nome}!
+				</p>
 			</div>
 
+			<!-- Imagem da fachada da FinanTech -->
+			<div class="fachada-container">
+				<img
+					src="/images/finantech-fachada.png"
+					alt="Fachada da empresa FinanTech"
+					class="imagem-empresa"
+				/>
+			</div>
+
+			<!-- Informações de contato -->
 			<div class="grid-contato">
 				<Cartao>
 					<h2>Nossa Sede</h2>
 					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco}<br/>
-						{empresa.contato.endereco.bairro}<br/>
-						{empresa.contato.endereco.cidadeEstado}<br/>
+						{empresa.contato.endereco.logradouro}<br />
+						{empresa.contato.endereco.bairro}<br />
+						{empresa.contato.endereco.cidadeEstado}<br />
 						CEP: {empresa.contato.endereco.cep}
 					</address>
 				</Cartao>
 
 				<Cartao>
 					<h2>Canais Digitais</h2>
-					<p><strong>E-mail:</strong> <a href={`mailto:${empresa.contato.email}`}>{empresa.contato.email}</a></p>
-					<p><strong>Telefone:</strong> {empresa.contato.telefone}</p>
+					<p>
+						<strong>E-mail:</strong>
+						<a href={`mailto:${empresa.contato.email}`}>
+							{empresa.contato.email}
+						</a>
+					</p>
+
+					<p>
+						<strong>Telefone:</strong>
+						<a href={`tel:${empresa.contato.telefone.replace(/\D/g, '')}`}>
+							{empresa.contato.telefone}
+						</a>
+					</p>
 				</Cartao>
 			</div>
 		</div>
@@ -38,12 +63,27 @@ import { empresa } from '../data/empresa.js';
 
 <style>
 	.cabecalho-secao {
-		margin-bottom: 3rem;
+		margin-bottom: 2rem;
 	}
 
 	.cabecalho-secao p {
 		font-size: 1.125rem;
 		color: var(--cor-texto-secundario);
+	}
+
+	.fachada-container {
+		width: 100%;
+		margin: 2rem auto 3rem;
+	}
+
+	.imagem-empresa {
+		display: block;
+		width: 100%;
+		max-width: 900px;
+		height: auto;
+		margin: 0 auto;
+		border-radius: 12px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 	}
 
 	.grid-contato {

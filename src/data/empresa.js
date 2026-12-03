@@ -38,8 +38,8 @@ export const empresa = {
     "Pequenas e médias empresas, empreendedores, comerciantes e profissionais autônomos que precisam organizar receitas, despesas, pagamentos, fluxo de caixa e outras informações financeiras.",
 
   contato: {
-    email: "contato@finantech.com.br",
-    telefone: "(86) 4002-8922",
+    email: " contato@finantech.com.br",
+    telefone: " (86) 4002-8922",
     endereco: {
       logradouro: "Rua dos Banzeiros, nº 250",
       bairro: "Centro",

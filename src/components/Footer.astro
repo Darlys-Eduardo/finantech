@@ -1,3 +1,4 @@
+
 ---
 import { empresa } from '../data/empresa.js';
 
@@ -6,6 +7,7 @@ const anoAtual = new Date().getFullYear();
 
 <footer class="rodape">
 	<div class="faixa-topo"></div>
+
 	<div class="container rodape-container">
 		<div class="rodape-marca">
 			<h2>{empresa.nome}</h2>
@@ -14,11 +16,23 @@ const anoAtual = new Date().getFullYear();
 
 		<div class="rodape-contato">
 			<p>{empresa.contato.endereco.logradouro}</p>
-			<p>{empresa.contato.endereco} - {empresa.contato.endereco.bairro}</p>
-			<p>{empresa.contato.endereco.cidadeEstado} - CEP: {empresa.contato.endereco.cep}</p>
+
+			<p>
+				{empresa.contato.endereco.bairro}
+				{empresa.contato.endereco.cidadeEstado}
+				- CEP: {empresa.contato.endereco.cep}
+			</p>
+
 			<div class="links-contato">
-				<a href={`mailto:${empresa.contato.email}`}>{empresa.contato.email}</a>
-				<p>{empresa.contato.telefone}</p>
+				<a href={`mailto:${empresa.contato.email}`}>
+					{empresa.contato.email}
+				</a>
+
+				<p>
+					<a href={`tel:${empresa.contato.telefone.replace(/\D/g, '')}`}>
+						{empresa.contato.telefone}
+					</a>
+				</p>
 			</div>
 		</div>
 	</div>
@@ -49,7 +63,8 @@ const anoAtual = new Date().getFullYear();
 		margin-bottom: 0.5rem;
 	}
 
-	.rodape-marca p, .rodape-contato p {
+	.rodape-marca p,
+	.rodape-contato p {
 		color: var(--cor-texto-invertido-suave);
 		font-size: 0.875rem;
 		margin-bottom: 0.25rem;
